@@ -1,4 +1,4 @@
-# study-modern-javascript-core
+# modern-javascript-core
 
 > A modular reference architecture and progressive masterclass laboratory covering modern JavaScript (ES6+), DOM component design, Webpack asset compilation, full-stack REST integration, and multi-tier testing.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`js-refresh` is structured as a modular curriculum monorepo designed to systematically deconstruct modern JavaScript from runtime primitives to enterprise production patterns. Rather than a singular monolithic application, the codebase is decomposed into 26 discrete, self-contained architectural modules that isolate specific runtime behaviors, browser APIs, security constraints, and full-stack integration points.
+`modern-javascript-core` is structured as a modular curriculum monorepo designed to systematically deconstruct modern JavaScript from runtime primitives to enterprise production patterns. Rather than a singular monolithic application, the codebase is decomposed into 26 discrete, self-contained architectural modules that isolate specific runtime behaviors, browser APIs, security constraints, and full-stack integration points.
 
 * **Context:** Comprehensive engineering reference and skill-reinforcement sandbox based on advanced JavaScript paradigms. Built to explore deep language internals, browser runtime mechanics, tooling pipelines, and full-stack integration without framework abstractions before benchmarking them against modern frameworks.
 * **Key Patterns:**
@@ -23,7 +23,7 @@
 ### Modular Architecture Map
 
 ```
-js-refresh/
+modern-javascript-core/
 ├── 02_basics ... 09_objects        # Core Language: Types, control flow, functions, memory, DOM, arrays & objects
 ├── 10_oop-and-classes              # OOP design: Classes, private fields, inheritance, and static methods
 ├── 11_prototypes-and-constructor   # Prototypal inheritance: Prototype chains, `__proto__`, constructor functions
